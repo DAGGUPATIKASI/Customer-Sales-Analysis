@@ -1,0 +1,301 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Region,Quantity,Unit_Price,Sales
+ORD1001,2025-01-01,Customer_38,Headphones,Accessories,South,4,3000,12000
+ORD1002,2025-01-02,Customer_25,Smart Watch,Accessories,East,4,5000,20000
+ORD1003,2025-01-03,Customer_94,Tablet,Electronics,West,1,18000,18000
+ORD1004,2025-01-04,Customer_47,Smart Watch,Accessories,West,3,5000,15000
+ORD1005,2025-01-05,Customer_54,Smart Watch,Accessories,North,3,5000,15000
+ORD1006,2025-01-06,Customer_96,Mobile,Electronics,North,3,25000,75000
+ORD1007,2025-01-07,Customer_100,Tablet,Electronics,South,5,18000,90000
+ORD1008,2025-01-08,Customer_61,Tablet,Electronics,West,2,18000,36000
+ORD1009,2025-01-09,Customer_98,Tablet,Electronics,North,5,18000,90000
+ORD1010,2025-01-10,Customer_64,Smart Watch,Accessories,East,2,5000,10000
+ORD1011,2025-01-11,Customer_86,Headphones,Accessories,East,3,3000,9000
+ORD1012,2025-01-12,Customer_33,Tablet,Electronics,North,3,18000,54000
+ORD1013,2025-01-13,Customer_88,Smart Watch,Accessories,North,5,5000,25000
+ORD1014,2025-01-14,Customer_34,Mobile,Electronics,West,5,25000,125000
+ORD1015,2025-01-15,Customer_68,Headphones,Accessories,West,2,3000,6000
+ORD1016,2025-01-16,Customer_19,Mobile,Electronics,South,4,25000,100000
+ORD1017,2025-01-17,Customer_26,Headphones,Accessories,West,2,3000,6000
+ORD1018,2025-01-18,Customer_96,Smart Watch,Accessories,East,5,5000,25000
+ORD1019,2025-01-19,Customer_55,Laptop,Electronics,East,5,55000,275000
+ORD1020,2025-01-20,Customer_59,Headphones,Accessories,North,1,3000,3000
+ORD1021,2025-01-21,Customer_68,Mobile,Electronics,West,5,25000,125000
+ORD1022,2025-01-22,Customer_47,Smart Watch,Accessories,South,1,5000,5000
+ORD1023,2025-01-23,Customer_25,Headphones,Accessories,East,4,3000,12000
+ORD1024,2025-01-24,Customer_33,Laptop,Electronics,East,2,55000,110000
+ORD1025,2025-01-25,Customer_48,Laptop,Electronics,South,2,55000,110000
+ORD1026,2025-01-26,Customer_87,Tablet,Electronics,South,1,18000,18000
+ORD1027,2025-01-27,Customer_24,Tablet,Electronics,East,2,18000,36000
+ORD1028,2025-01-28,Customer_67,Mobile,Electronics,East,5,25000,125000
+ORD1029,2025-01-29,Customer_28,Headphones,Accessories,South,3,3000,9000
+ORD1030,2025-01-30,Customer_3,Headphones,Accessories,East,1,3000,3000
+ORD1031,2025-01-31,Customer_91,Tablet,Electronics,North,2,18000,36000
+ORD1032,2025-02-01,Customer_18,Headphones,Accessories,North,1,3000,3000
+ORD1033,2025-02-02,Customer_34,Headphones,Accessories,South,1,3000,3000
+ORD1034,2025-02-03,Customer_10,Laptop,Electronics,West,3,55000,165000
+ORD1035,2025-02-04,Customer_44,Tablet,Electronics,South,5,18000,90000
+ORD1036,2025-02-05,Customer_49,Smart Watch,Accessories,South,1,5000,5000
+ORD1037,2025-02-06,Customer_40,Tablet,Electronics,West,2,18000,36000
+ORD1038,2025-02-07,Customer_94,Smart Watch,Accessories,West,4,5000,20000
+ORD1039,2025-02-08,Customer_43,Laptop,Electronics,West,1,55000,55000
+ORD1040,2025-02-09,Customer_27,Mobile,Electronics,North,1,25000,25000
+ORD1041,2025-02-10,Customer_100,Headphones,Accessories,East,3,3000,9000
+ORD1042,2025-02-11,Customer_51,Laptop,Electronics,North,5,55000,275000
+ORD1043,2025-02-12,Customer_26,Headphones,Accessories,East,4,3000,12000
+ORD1044,2025-02-13,Customer_25,Mobile,Electronics,North,2,25000,50000
+ORD1045,2025-02-14,Customer_14,Mobile,Electronics,East,4,25000,100000
+ORD1046,2025-02-15,Customer_61,Laptop,Electronics,North,2,55000,110000
+ORD1047,2025-02-16,Customer_8,Mobile,Electronics,West,5,25000,125000
+ORD1048,2025-02-17,Customer_58,Smart Watch,Accessories,South,2,5000,10000
+ORD1049,2025-02-18,Customer_37,Mobile,Electronics,North,3,25000,75000
+ORD1050,2025-02-19,Customer_46,Headphones,Accessories,East,3,3000,9000
+ORD1051,2025-02-20,Customer_21,Headphones,Accessories,West,3,3000,9000
+ORD1052,2025-02-21,Customer_66,Headphones,Accessories,North,3,3000,9000
+ORD1053,2025-02-22,Customer_9,Headphones,Accessories,North,4,3000,12000
+ORD1054,2025-02-23,Customer_17,Smart Watch,Accessories,West,5,5000,25000
+ORD1055,2025-02-24,Customer_15,Tablet,Electronics,North,2,18000,36000
+ORD1056,2025-02-25,Customer_77,Laptop,Electronics,South,2,55000,110000
+ORD1057,2025-02-26,Customer_88,Headphones,Accessories,North,3,3000,9000
+ORD1058,2025-02-27,Customer_16,Mobile,Electronics,South,3,25000,75000
+ORD1059,2025-02-28,Customer_93,Headphones,Accessories,South,1,3000,3000
+ORD1060,2025-03-01,Customer_99,Mobile,Electronics,West,5,25000,125000
+ORD1061,2025-03-02,Customer_67,Mobile,Electronics,North,4,25000,100000
+ORD1062,2025-03-03,Customer_33,Headphones,Accessories,West,2,3000,6000
+ORD1063,2025-03-04,Customer_88,Smart Watch,Accessories,North,1,5000,5000
+ORD1064,2025-03-05,Customer_64,Mobile,Electronics,North,1,25000,25000
+ORD1065,2025-03-06,Customer_87,Mobile,Electronics,East,2,25000,50000
+ORD1066,2025-03-07,Customer_52,Headphones,Accessories,North,4,3000,12000
+ORD1067,2025-03-08,Customer_26,Mobile,Electronics,West,1,25000,25000
+ORD1068,2025-03-09,Customer_59,Mobile,Electronics,South,1,25000,25000
+ORD1069,2025-03-10,Customer_64,Headphones,Accessories,North,5,3000,15000
+ORD1070,2025-03-11,Customer_63,Headphones,Accessories,East,4,3000,12000
+ORD1071,2025-03-12,Customer_23,Laptop,Electronics,West,1,55000,55000
+ORD1072,2025-03-13,Customer_59,Smart Watch,Accessories,North,4,5000,20000
+ORD1073,2025-03-14,Customer_59,Smart Watch,Accessories,West,2,5000,10000
+ORD1074,2025-03-15,Customer_87,Mobile,Electronics,East,3,25000,75000
+ORD1075,2025-03-16,Customer_50,Smart Watch,Accessories,East,1,5000,5000
+ORD1076,2025-03-17,Customer_53,Mobile,Electronics,West,5,25000,125000
+ORD1077,2025-03-18,Customer_43,Laptop,Electronics,North,2,55000,110000
+ORD1078,2025-03-19,Customer_71,Headphones,Accessories,South,4,3000,12000
+ORD1079,2025-03-20,Customer_16,Headphones,Accessories,East,2,3000,6000
+ORD1080,2025-03-21,Customer_55,Headphones,Accessories,North,1,3000,3000
+ORD1081,2025-03-22,Customer_61,Smart Watch,Accessories,North,4,5000,20000
+ORD1082,2025-03-23,Customer_98,Laptop,Electronics,South,3,55000,165000
+ORD1083,2025-03-24,Customer_9,Smart Watch,Accessories,East,2,5000,10000
+ORD1084,2025-03-25,Customer_54,Smart Watch,Accessories,East,1,5000,5000
+ORD1085,2025-03-26,Customer_61,Laptop,Electronics,North,5,55000,275000
+ORD1086,2025-03-27,Customer_6,Laptop,Electronics,North,4,55000,220000
+ORD1087,2025-03-28,Customer_69,Laptop,Electronics,South,2,55000,110000
+ORD1088,2025-03-29,Customer_7,Laptop,Electronics,South,2,55000,110000
+ORD1089,2025-03-30,Customer_97,Headphones,Accessories,East,3,3000,9000
+ORD1090,2025-03-31,Customer_95,Tablet,Electronics,West,3,18000,54000
+ORD1091,2025-04-01,Customer_48,Tablet,Electronics,East,5,18000,90000
+ORD1092,2025-04-02,Customer_100,Laptop,Electronics,North,5,55000,275000
+ORD1093,2025-04-03,Customer_56,Tablet,Electronics,East,1,18000,18000
+ORD1094,2025-04-04,Customer_41,Tablet,Electronics,West,1,18000,18000
+ORD1095,2025-04-05,Customer_53,Laptop,Electronics,South,5,55000,275000
+ORD1096,2025-04-06,Customer_17,Tablet,Electronics,West,5,18000,90000
+ORD1097,2025-04-07,Customer_14,Smart Watch,Accessories,West,4,5000,20000
+ORD1098,2025-04-08,Customer_31,Mobile,Electronics,West,3,25000,75000
+ORD1099,2025-04-09,Customer_20,Mobile,Electronics,South,1,25000,25000
+ORD1100,2025-04-10,Customer_18,Laptop,Electronics,West,3,55000,165000
+ORD1101,2025-04-11,Customer_64,Headphones,Accessories,West,3,3000,9000
+ORD1102,2025-04-12,Customer_20,Laptop,Electronics,West,5,55000,275000
+ORD1103,2025-04-13,Customer_93,Headphones,Accessories,North,4,3000,12000
+ORD1104,2025-04-14,Customer_59,Mobile,Electronics,West,2,25000,50000
+ORD1105,2025-04-15,Customer_56,Laptop,Electronics,South,4,55000,220000
+ORD1106,2025-04-16,Customer_91,Smart Watch,Accessories,West,4,5000,20000
+ORD1107,2025-04-17,Customer_91,Tablet,Electronics,West,3,18000,54000
+ORD1108,2025-04-18,Customer_63,Headphones,Accessories,South,4,3000,12000
+ORD1109,2025-04-19,Customer_24,Tablet,Electronics,West,1,18000,18000
+ORD1110,2025-04-20,Customer_10,Tablet,Electronics,South,3,18000,54000
+ORD1111,2025-04-21,Customer_13,Laptop,Electronics,West,1,55000,55000
+ORD1112,2025-04-22,Customer_2,Tablet,Electronics,South,2,18000,36000
+ORD1113,2025-04-23,Customer_59,Smart Watch,Accessories,West,3,5000,15000
+ORD1114,2025-04-24,Customer_2,Tablet,Electronics,West,2,18000,36000
+ORD1115,2025-04-25,Customer_35,Laptop,Electronics,North,3,55000,165000
+ORD1116,2025-04-26,Customer_97,Smart Watch,Accessories,North,5,5000,25000
+ORD1117,2025-04-27,Customer_49,Mobile,Electronics,West,4,25000,100000
+ORD1118,2025-04-28,Customer_90,Tablet,Electronics,West,5,18000,90000
+ORD1119,2025-04-29,Customer_2,Laptop,Electronics,East,2,55000,110000
+ORD1120,2025-04-30,Customer_17,Mobile,Electronics,South,4,25000,100000
+ORD1121,2025-05-01,Customer_62,Mobile,Electronics,East,3,25000,75000
+ORD1122,2025-05-02,Customer_65,Headphones,Accessories,North,4,3000,12000
+ORD1123,2025-05-03,Customer_64,Smart Watch,Accessories,North,1,5000,5000
+ORD1124,2025-05-04,Customer_70,Tablet,Electronics,North,4,18000,72000
+ORD1125,2025-05-05,Customer_23,Laptop,Electronics,North,1,55000,55000
+ORD1126,2025-05-06,Customer_94,Headphones,Accessories,West,4,3000,12000
+ORD1127,2025-05-07,Customer_68,Smart Watch,Accessories,North,1,5000,5000
+ORD1128,2025-05-08,Customer_77,Headphones,Accessories,West,2,3000,6000
+ORD1129,2025-05-09,Customer_27,Smart Watch,Accessories,West,5,5000,25000
+ORD1130,2025-05-10,Customer_17,Smart Watch,Accessories,North,3,5000,15000
+ORD1131,2025-05-11,Customer_52,Tablet,Electronics,North,4,18000,72000
+ORD1132,2025-05-12,Customer_87,Smart Watch,Accessories,South,5,5000,25000
+ORD1133,2025-05-13,Customer_58,Headphones,Accessories,East,3,3000,9000
+ORD1134,2025-05-14,Customer_30,Smart Watch,Accessories,North,3,5000,15000
+ORD1135,2025-05-15,Customer_79,Tablet,Electronics,South,1,18000,18000
+ORD1136,2025-05-16,Customer_93,Tablet,Electronics,South,2,18000,36000
+ORD1137,2025-05-17,Customer_70,Headphones,Accessories,East,2,3000,6000
+ORD1138,2025-05-18,Customer_48,Mobile,Electronics,West,5,25000,125000
+ORD1139,2025-05-19,Customer_95,Mobile,Electronics,North,2,25000,50000
+ORD1140,2025-05-20,Customer_63,Smart Watch,Accessories,East,4,5000,20000
+ORD1141,2025-05-21,Customer_70,Laptop,Electronics,North,2,55000,110000
+ORD1142,2025-05-22,Customer_77,Smart Watch,Accessories,South,5,5000,25000
+ORD1143,2025-05-23,Customer_17,Headphones,Accessories,South,2,3000,6000
+ORD1144,2025-05-24,Customer_91,Headphones,Accessories,West,4,3000,12000
+ORD1145,2025-05-25,Customer_91,Headphones,Accessories,South,1,3000,3000
+ORD1146,2025-05-26,Customer_49,Headphones,Accessories,South,5,3000,15000
+ORD1147,2025-05-27,Customer_86,Headphones,Accessories,East,1,3000,3000
+ORD1148,2025-05-28,Customer_40,Tablet,Electronics,North,1,18000,18000
+ORD1149,2025-05-29,Customer_101,Mobile,Electronics,North,1,25000,25000
+ORD1150,2025-05-30,Customer_34,Headphones,Accessories,East,3,3000,9000
+ORD1151,2025-05-31,Customer_95,Laptop,Electronics,West,3,55000,165000
+ORD1152,2025-06-01,Customer_24,Laptop,Electronics,North,1,55000,55000
+ORD1153,2025-06-02,Customer_11,Laptop,Electronics,South,5,55000,275000
+ORD1154,2025-06-03,Customer_70,Laptop,Electronics,North,4,55000,220000
+ORD1155,2025-06-04,Customer_101,Tablet,Electronics,South,4,18000,72000
+ORD1156,2025-06-05,Customer_35,Laptop,Electronics,West,2,55000,110000
+ORD1157,2025-06-06,Customer_53,Headphones,Accessories,East,5,3000,15000
+ORD1158,2025-06-07,Customer_96,Smart Watch,Accessories,North,3,5000,15000
+ORD1159,2025-06-08,Customer_11,Laptop,Electronics,East,1,55000,55000
+ORD1160,2025-06-09,Customer_20,Tablet,Electronics,North,2,18000,36000
+ORD1161,2025-06-10,Customer_59,Tablet,Electronics,South,4,18000,72000
+ORD1162,2025-06-11,Customer_97,Laptop,Electronics,East,3,55000,165000
+ORD1163,2025-06-12,Customer_2,Smart Watch,Accessories,North,3,5000,15000
+ORD1164,2025-06-13,Customer_70,Laptop,Electronics,South,1,55000,55000
+ORD1165,2025-06-14,Customer_5,Tablet,Electronics,East,4,18000,72000
+ORD1166,2025-06-15,Customer_17,Mobile,Electronics,East,5,25000,125000
+ORD1167,2025-06-16,Customer_25,Headphones,Accessories,North,3,3000,9000
+ORD1168,2025-06-17,Customer_81,Tablet,Electronics,North,1,18000,18000
+ORD1169,2025-06-18,Customer_3,Laptop,Electronics,North,5,55000,275000
+ORD1170,2025-06-19,Customer_93,Headphones,Accessories,South,4,3000,12000
+ORD1171,2025-06-20,Customer_33,Laptop,Electronics,North,3,55000,165000
+ORD1172,2025-06-21,Customer_92,Laptop,Electronics,East,5,55000,275000
+ORD1173,2025-06-22,Customer_85,Mobile,Electronics,East,5,25000,125000
+ORD1174,2025-06-23,Customer_25,Headphones,Accessories,North,5,3000,15000
+ORD1175,2025-06-24,Customer_13,Headphones,Accessories,North,3,3000,9000
+ORD1176,2025-06-25,Customer_51,Mobile,Electronics,West,3,25000,75000
+ORD1177,2025-06-26,Customer_36,Tablet,Electronics,East,2,18000,36000
+ORD1178,2025-06-27,Customer_34,Laptop,Electronics,South,4,55000,220000
+ORD1179,2025-06-28,Customer_34,Smart Watch,Accessories,West,1,5000,5000
+ORD1180,2025-06-29,Customer_62,Laptop,Electronics,North,5,55000,275000
+ORD1181,2025-06-30,Customer_52,Laptop,Electronics,North,2,55000,110000
+ORD1182,2025-07-01,Customer_44,Tablet,Electronics,East,1,18000,18000
+ORD1183,2025-07-02,Customer_13,Laptop,Electronics,North,2,55000,110000
+ORD1184,2025-07-03,Customer_68,Mobile,Electronics,South,3,25000,75000
+ORD1185,2025-07-04,Customer_66,Mobile,Electronics,East,5,25000,125000
+ORD1186,2025-07-05,Customer_34,Headphones,Accessories,North,1,3000,3000
+ORD1187,2025-07-06,Customer_41,Smart Watch,Accessories,East,1,5000,5000
+ORD1188,2025-07-07,Customer_75,Laptop,Electronics,North,1,55000,55000
+ORD1189,2025-07-08,Customer_44,Laptop,Electronics,North,1,55000,55000
+ORD1190,2025-07-09,Customer_45,Tablet,Electronics,North,1,18000,18000
+ORD1191,2025-07-10,Customer_30,Mobile,Electronics,South,2,25000,50000
+ORD1192,2025-07-11,Customer_14,Smart Watch,Accessories,South,5,5000,25000
+ORD1193,2025-07-12,Customer_13,Headphones,Accessories,East,3,3000,9000
+ORD1194,2025-07-13,Customer_96,Mobile,Electronics,North,3,25000,75000
+ORD1195,2025-07-14,Customer_47,Headphones,Accessories,North,3,3000,9000
+ORD1196,2025-07-15,Customer_3,Tablet,Electronics,South,3,18000,54000
+ORD1197,2025-07-16,Customer_36,Tablet,Electronics,North,2,18000,36000
+ORD1198,2025-07-17,Customer_88,Laptop,Electronics,South,4,55000,220000
+ORD1199,2025-07-18,Customer_82,Smart Watch,Accessories,North,5,5000,25000
+ORD1200,2025-07-19,Customer_91,Headphones,Accessories,East,1,3000,3000
+ORD1201,2025-07-20,Customer_9,Mobile,Electronics,North,4,25000,100000
+ORD1202,2025-07-21,Customer_94,Tablet,Electronics,North,3,18000,54000
+ORD1203,2025-07-22,Customer_27,Laptop,Electronics,West,4,55000,220000
+ORD1204,2025-07-23,Customer_75,Laptop,Electronics,South,5,55000,275000
+ORD1205,2025-07-24,Customer_91,Headphones,Accessories,North,1,3000,3000
+ORD1206,2025-07-25,Customer_35,Tablet,Electronics,North,1,18000,18000
+ORD1207,2025-07-26,Customer_8,Smart Watch,Accessories,West,5,5000,25000
+ORD1208,2025-07-27,Customer_69,Tablet,Electronics,West,5,18000,90000
+ORD1209,2025-07-28,Customer_59,Headphones,Accessories,South,3,3000,9000
+ORD1210,2025-07-29,Customer_76,Headphones,Accessories,West,1,3000,3000
+ORD1211,2025-07-30,Customer_30,Tablet,Electronics,East,4,18000,72000
+ORD1212,2025-07-31,Customer_37,Headphones,Accessories,West,2,3000,6000
+ORD1213,2025-08-01,Customer_90,Tablet,Electronics,East,2,18000,36000
+ORD1214,2025-08-02,Customer_22,Mobile,Electronics,South,5,25000,125000
+ORD1215,2025-08-03,Customer_37,Tablet,Electronics,South,3,18000,54000
+ORD1216,2025-08-04,Customer_11,Tablet,Electronics,South,2,18000,36000
+ORD1217,2025-08-05,Customer_74,Headphones,Accessories,South,1,3000,3000
+ORD1218,2025-08-06,Customer_25,Headphones,Accessories,South,5,3000,15000
+ORD1219,2025-08-07,Customer_65,Laptop,Electronics,East,4,55000,220000
+ORD1220,2025-08-08,Customer_100,Laptop,Electronics,East,5,55000,275000
+ORD1221,2025-08-09,Customer_50,Mobile,Electronics,South,4,25000,100000
+ORD1222,2025-08-10,Customer_100,Laptop,Electronics,West,5,55000,275000
+ORD1223,2025-08-11,Customer_37,Tablet,Electronics,North,5,18000,90000
+ORD1224,2025-08-12,Customer_83,Headphones,Accessories,South,5,3000,15000
+ORD1225,2025-08-13,Customer_97,Laptop,Electronics,West,4,55000,220000
+ORD1226,2025-08-14,Customer_25,Laptop,Electronics,North,4,55000,220000
+ORD1227,2025-08-15,Customer_24,Mobile,Electronics,South,5,25000,125000
+ORD1228,2025-08-16,Customer_63,Mobile,Electronics,South,2,25000,50000
+ORD1229,2025-08-17,Customer_97,Tablet,Electronics,East,3,18000,54000
+ORD1230,2025-08-18,Customer_38,Headphones,Accessories,North,3,3000,9000
+ORD1231,2025-08-19,Customer_13,Mobile,Electronics,North,3,25000,75000
+ORD1232,2025-08-20,Customer_56,Laptop,Electronics,West,4,55000,220000
+ORD1233,2025-08-21,Customer_14,Headphones,Accessories,East,4,3000,12000
+ORD1234,2025-08-22,Customer_24,Headphones,Accessories,East,2,3000,6000
+ORD1235,2025-08-23,Customer_90,Laptop,Electronics,East,3,55000,165000
+ORD1236,2025-08-24,Customer_100,Mobile,Electronics,East,3,25000,75000
+ORD1237,2025-08-25,Customer_31,Laptop,Electronics,North,5,55000,275000
+ORD1238,2025-08-26,Customer_18,Headphones,Accessories,North,4,3000,12000
+ORD1239,2025-08-27,Customer_63,Smart Watch,Accessories,South,3,5000,15000
+ORD1240,2025-08-28,Customer_85,Smart Watch,Accessories,South,2,5000,10000
+ORD1241,2025-08-29,Customer_90,Tablet,Electronics,East,2,18000,36000
+ORD1242,2025-08-30,Customer_87,Laptop,Electronics,East,3,55000,165000
+ORD1243,2025-08-31,Customer_14,Laptop,Electronics,East,4,55000,220000
+ORD1244,2025-09-01,Customer_60,Tablet,Electronics,South,2,18000,36000
+ORD1245,2025-09-02,Customer_20,Tablet,Electronics,West,5,18000,90000
+ORD1246,2025-09-03,Customer_50,Tablet,Electronics,West,2,18000,36000
+ORD1247,2025-09-04,Customer_101,Headphones,Accessories,South,1,3000,3000
+ORD1248,2025-09-05,Customer_13,Laptop,Electronics,South,1,55000,55000
+ORD1249,2025-09-06,Customer_62,Headphones,Accessories,South,4,3000,12000
+ORD1250,2025-09-07,Customer_20,Tablet,Electronics,South,3,18000,54000
+ORD1251,2025-09-08,Customer_77,Laptop,Electronics,South,4,55000,220000
+ORD1252,2025-09-09,Customer_10,Headphones,Accessories,South,4,3000,12000
+ORD1253,2025-09-10,Customer_72,Headphones,Accessories,East,4,3000,12000
+ORD1254,2025-09-11,Customer_29,Tablet,Electronics,East,4,18000,72000
+ORD1255,2025-09-12,Customer_79,Laptop,Electronics,East,5,55000,275000
+ORD1256,2025-09-13,Customer_96,Tablet,Electronics,East,5,18000,90000
+ORD1257,2025-09-14,Customer_53,Laptop,Electronics,South,2,55000,110000
+ORD1258,2025-09-15,Customer_84,Smart Watch,Accessories,West,1,5000,5000
+ORD1259,2025-09-16,Customer_17,Mobile,Electronics,North,4,25000,100000
+ORD1260,2025-09-17,Customer_70,Mobile,Electronics,South,2,25000,50000
+ORD1261,2025-09-18,Customer_100,Mobile,Electronics,North,1,25000,25000
+ORD1262,2025-09-19,Customer_13,Tablet,Electronics,West,3,18000,54000
+ORD1263,2025-09-20,Customer_26,Smart Watch,Accessories,East,5,5000,25000
+ORD1264,2025-09-21,Customer_53,Laptop,Electronics,West,1,55000,55000
+ORD1265,2025-09-22,Customer_86,Headphones,Accessories,South,3,3000,9000
+ORD1266,2025-09-23,Customer_101,Laptop,Electronics,East,1,55000,55000
+ORD1267,2025-09-24,Customer_54,Headphones,Accessories,South,5,3000,15000
+ORD1268,2025-09-25,Customer_24,Laptop,Electronics,East,5,55000,275000
+ORD1269,2025-09-26,Customer_17,Smart Watch,Accessories,North,2,5000,10000
+ORD1270,2025-09-27,Customer_58,Headphones,Accessories,North,4,3000,12000
+ORD1271,2025-09-28,Customer_40,Tablet,Electronics,North,1,18000,18000
+ORD1272,2025-09-29,Customer_54,Laptop,Electronics,West,1,55000,55000
+ORD1273,2025-09-30,Customer_43,Laptop,Electronics,South,3,55000,165000
+ORD1274,2025-10-01,Customer_59,Headphones,Accessories,West,5,3000,15000
+ORD1275,2025-10-02,Customer_40,Tablet,Electronics,North,1,18000,18000
+ORD1276,2025-10-03,Customer_15,Tablet,Electronics,South,5,18000,90000
+ORD1277,2025-10-04,Customer_96,Smart Watch,Accessories,North,1,5000,5000
+ORD1278,2025-10-05,Customer_6,Tablet,Electronics,West,2,18000,36000
+ORD1279,2025-10-06,Customer_36,Tablet,Electronics,West,4,18000,72000
+ORD1280,2025-10-07,Customer_88,Tablet,Electronics,West,1,18000,18000
+ORD1281,2025-10-08,Customer_94,Mobile,Electronics,North,5,25000,125000
+ORD1282,2025-10-09,Customer_76,Smart Watch,Accessories,South,2,5000,10000
+ORD1283,2025-10-10,Customer_19,Laptop,Electronics,South,1,55000,55000
+ORD1284,2025-10-11,Customer_77,Headphones,Accessories,North,3,3000,9000
+ORD1285,2025-10-12,Customer_10,Laptop,Electronics,South,4,55000,220000
+ORD1286,2025-10-13,Customer_75,Smart Watch,Accessories,North,1,5000,5000
+ORD1287,2025-10-14,Customer_59,Headphones,Accessories,South,2,3000,6000
+ORD1288,2025-10-15,Customer_18,Smart Watch,Accessories,East,3,5000,15000
+ORD1289,2025-10-16,Customer_8,Tablet,Electronics,East,2,18000,36000
+ORD1290,2025-10-17,Customer_47,Headphones,Accessories,West,2,3000,6000
+ORD1291,2025-10-18,Customer_14,Tablet,Electronics,East,3,18000,54000
+ORD1292,2025-10-19,Customer_41,Laptop,Electronics,East,2,55000,110000
+ORD1293,2025-10-20,Customer_43,Laptop,Electronics,East,3,55000,165000
+ORD1294,2025-10-21,Customer_10,Headphones,Accessories,North,1,3000,3000
+ORD1295,2025-10-22,Customer_51,Headphones,Accessories,East,3,3000,9000
+ORD1296,2025-10-23,Customer_28,Smart Watch,Accessories,East,3,5000,15000
+ORD1297,2025-10-24,Customer_67,Smart Watch,Accessories,West,4,5000,20000
+ORD1298,2025-10-25,Customer_6,Tablet,Electronics,East,3,18000,54000
+ORD1299,2025-10-26,Customer_30,Headphones,Accessories,East,3,3000,9000
+ORD1300,2025-10-27,Customer_38,Laptop,Electronics,South,1,55000,55000
